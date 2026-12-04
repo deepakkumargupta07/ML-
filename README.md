@@ -20,4 +20,3 @@ You can access the complete dataset using the Google Drive link below:
 - 12 Tree Species
 - JPG / PNG Images
 
-**Note:** Please download the dataset and organize the folders before running the training notebook.
